@@ -1,0 +1,25 @@
+<Project Sdk="Dalamud.NET.Sdk/14.0.1">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>ElliCon</RootNamespace>
+    <AssemblyName>ElliCon</AssemblyName>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Use_DalamudPackager>false</Use_DalamudPackager>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <PackageId>ElliCon</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Elli</Authors>
+    <Description>Controller support library for Dalamud plugins</Description>
+    <PackageTags>dalamud;ffxiv;controller;gamepad</PackageTags>
+  </PropertyGroup>
+</Project>
